@@ -349,46 +349,6 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* CTA Section */}
-        <section className="bg-gradient-to-r from-primary to-accent text-white py-16 md:py-24">
-          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 className="text-3xl md:text-4xl font-serif font-bold mb-4">
-              Sẵn sàng khám phá phong cách của bạn?
-            </h2>
-            <p className="text-lg text-gray-100 mb-8 text-pretty">
-              Tham gia cộng đồng của hàng ngàn khách hàng hài lòng và tìm kiếm chiếc quần áo yêu thích của bạn hôm nay
-            </p>
-            <Link href="/user/shop">
-              <Button className="bg-white text-primary hover:bg-gray-100 px-8 py-6 text-lg font-semibold">
-                Bắt đầu mua sắm
-                <ChevronRight className="ml-2 w-5 h-5" />
-              </Button>
-            </Link>
-          </div>
-        </section>
-
-        {/* Newsletter Section */}
-        <section className="bg-secondary py-12 md:py-16">
-          <div className="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h3 className="text-2xl font-serif font-bold text-foreground mb-3">
-              Nhận ưu đãi độc quyền
-            </h3>
-            <p className="text-muted-foreground mb-6">
-              Đăng ký nhận bản tin của chúng tôi để nhận thông tin về bộ sưu tập mới và những ưu đãi độc quyền
-            </p>
-            <div className="flex gap-2">
-              <input
-                  type="email"
-                  placeholder="Nhập email của bạn"
-                  className="flex-1 px-4 py-3 border border-border rounded-lg bg-background text-foreground focus:outline-none focus:ring-2 focus:ring-primary"
-              />
-              <Button className="bg-primary text-primary-foreground hover:bg-primary/90 px-6">
-                Đăng ký
-              </Button>
-            </div>
-          </div>
-        </section>
-
         <Footer />
       </div>
   )
